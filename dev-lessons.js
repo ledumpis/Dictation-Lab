@@ -124,5 +124,20 @@ window.IE_DLP_DEPLOYED_LESSONS = [
         ]
       }
     ]
+  },
+  {
+    "id": "city-police-incident-report-form",
+    "title": "City Police Incident Report Form",
+    "level": "A2 – B1",
+    "type": "gapfill",
+    "context": "A woman named Anna Grieves is reporting a theft to the city police. She provides her personal information and describes when and where the incident happened, as well as the details of her stolen backpack. The police officer records all the information in an incident report form.",
+    "audio": "audio/city report.mp3",
+    "sentences": [
+      {
+        "english": "Victim Details\n- Name: Anna {{Grieves}}\n- Contact number: 07834 525 992\n- Permanent Address: 14 {{Dunstan}} Street\n- Postcode: {{WE84RT}}\nDetails of Incident\n- Date of theft: {{14th}} November\n- Estimated time of theft: between 1.30 pm and {{3.15}} pm\n- Exact location: outside the {{supermarket}} on High Street\nDescription of Stolen Item\n- Item type: Backpack Manufacturer/Brand: {{Pioneer}}\n- Material: mainly made of {{canvas}} (with leather straps)\n- Identifying features: has a broken {{zipper}} on the front\nAdministrative\n- Crime Reference Number: {{CZE889P}}",
+        "translation": "1. Thông tin nạn nhân (Victim Details)\n- Họ và tên: Anna Grieves\n- Số điện thoại liên hệ: 07834 525 992\n- Địa chỉ thường trú: Số 14, đường Dunstan\n- Mã bưu chính: WE84RT\n2. Chi tiết vụ việc (Details of Incident)\n- Ngày xảy ra vụ trộm: Ngày 14 tháng 11\n- Thời gian ước tính xảy ra vụ trộm: Từ 1 giờ 30 phút chiều đến 3 giờ 15 phút chiều\n- Địa điểm chính xác: Bên ngoài siêu thị trên đường High Street\n3. Mô tả tài sản bị mất (Description of Stolen Item)\n- Loại đồ vật: Ba lô\n- Nhà sản xuất / Thương hiệu: Pioneer\n- Chất liệu: Chủ yếu làm bằng vải canvas (có quai đeo bằng da)\n- Đặc điểm nhận dạng: Có một khóa kéo bị hỏng ở mặt trước\n4. Thông tin hành chính (Administrative)\n- Mã số tham chiếu vụ án: CZE889P",
+        "vocabulary": []
+      }
+    ]
   }
 ];
